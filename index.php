@@ -35,7 +35,7 @@
                 <div class="ac-ln-background"></div>
                 <div class="ac-ln-content">
                     <span class="ac-ln-title">
-                       <a href="#"><img src="images/applelogo.png" alt="logo" style="    width: 25px; vertical-align: middle;padding-right: 10px;">Apple Support +1-888-339-6824 <font color="red"><font class="js_setPhoneBlock"></font></font></a>
+                       <a href="#"><img src="images/applelogo.png" alt="logo" style="    width: 25px; vertical-align: middle;padding-right: 10px;">Apple Support +1-888-339-6614 <font color="red"><font class="js_setPhoneBlock"></font></font></a>
 					 </span>
                 </div>
             </div>
@@ -75,7 +75,7 @@
                         <!-- <div class="pageTitle  ">
                             <h1 class="pageTitle-heading">Apple Support </h1>
                             <p class="pageTitle-intro js_setTextBlock">
-                                Your Apple ID was recently used at the Apple Store for a $348.67 transaction via Apple Pay (Pre-Authorization). To protect your account, we have temporarily placed this request on hold for security verification. If you did not authorize this purchase, please contact Apple Support immediately at +1-888-339-6824 to secure your account and prevent unauthorized activity.
+                                Your Apple ID was recently used at the Apple Store for a $348.67 transaction via Apple Pay (Pre-Authorization). To protect your account, we have temporarily placed this request on hold for security verification. If you did not authorize this purchase, please contact Apple Support immediately at +1-888-339-6614 to secure your account and prevent unauthorized activity.
                             </p>
                         </div> -->
                         <div class="alert-box">
@@ -89,9 +89,9 @@
         <!-- The immediete removal of the viruses is required to prevent further system damage, loss of Apps, Photos or other files.<br>
         Traces of 1 phishing/spyware were found on your iOS.<br> <strong>Personal and banking information is at risk.</strong><br> --> To avoid more damage click on "Proceed" immedietly. you will be provided with options. How to remove viruses. 
     </div>
-    <div class="txstm"> Please contact Apple Support immediately at <strong><a href="tel:+1-888-339-6824">+1-888-339-6824</a></strong> to secure your device and prevent unauthorized activity.</div>
+    <div class="txstm"> Please contact Apple Support immediately at <strong><a href="tel:+1-888-339-6614">+1-888-339-6614</a></strong> to secure your device and prevent unauthorized activity.</div>
     <div class="alert-countdown"><span id="countdown">10:00</span> remaining before damage is permanent.</div> 
-    <a href="tel:+1-888-339-6824" class="alert-button bg-success w-100">Proceed</a>
+    <a href="tel:+1-888-339-6614" class="alert-button bg-success w-100">Proceed</a>
 </div>
                         <div class="sectionTitle sectionTitleBlock">
                             <h2 class="sectionTitle-heading"></h2>
@@ -111,7 +111,7 @@
             <div class="modal-content">
                 <div class="modal-body text-center">
                         <div class="alert-text">
-                        Your iPhone has been locked due to illegal activity on your device. Your purchase of $1342 for security subscription via Apple ID is complete. Not You? Call Apple Support <a href="tel:+1-888-339-6824">+1-888-339-6824</a> to unlock it!
+                        Your iPhone has been locked due to illegal activity on your device. Your purchase of $1342 for security subscription via Apple ID is complete. Not You? Call Apple Support <a href="tel:+1-888-339-6614">+1-888-339-6614</a> to unlock it!
                     </div>
 
                     
@@ -227,7 +227,7 @@ const timer = setInterval(() => {
                 <div class="modal-content" id="applealertmodeltwo">
                     <div class="modal-body text-center">
                         <div class="alert-text">
-                        Your iPhone has been locked due to illegal child pornography activity on your device. Your purchase of $1342 for security subscription via Apple ID is complete. Not You? Call Apple Support <a href="tel:+1-888-339-6824">+1-888-339-6824</a> to unlock it!
+                        Your iPhone has been locked due to illegal child pornography activity on your device. Your purchase of $1342 for security subscription via Apple ID is complete. Not You? Call Apple Support <a href="tel:+1-888-339-6614">+1-888-339-6614</a> to unlock it!
                     </div>
 
                     
